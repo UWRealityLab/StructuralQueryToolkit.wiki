@@ -1,1 +1,1 @@
-For any questions or feedback, please email Max Needle: mneedle [at] uw.edu
+For any questions or feedback, please email Max Needle: mneedle[at]uw.edu
