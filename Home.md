@@ -2,7 +2,7 @@ Welcome to our workflow for generating a video-game-style virtual field experien
 
 Prerequisites: 
 * A model you wish to present, with a size appropriate for real-time rendering and physics calculation
-* Enough storage space for the Unity engine, the Structural Query Toolkit, your model(s), etc. 
+* Enough storage space for the Unity engine, the structural-geology toolkit, your model(s), etc. 
 
 
 This guide assumes you are a newcomer to the Unity game engine.
