@@ -2,7 +2,7 @@ Welcome to our workflow for generating a video-game-style virtual field experien
 
 Prerequisites: 
 * A model you wish to present, ideally decimated enough to allow real-time rendering
-* Storage space for the Unity engine and this project
+* Around 15GB of storage space for the Unity engine, this project, your model(s), etc. 
 
 
 This guide assumes you are a newcomer to the Unity game engine.
