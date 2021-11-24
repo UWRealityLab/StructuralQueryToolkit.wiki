@@ -3,6 +3,7 @@ Welcome to our workflow for generating a video-game-style virtual field experien
 Prerequisites: 
 * A model you wish to present, with a size appropriate (less than 1.5 million vertices) for real-time rendering and physics calculation
 * Enough storage space for the Unity engine, the structural-geology toolkit, your model(s), etc. 
+* You meet the [Unity Editor system requirements](https://docs.unity3d.com/Manual/system-requirements.html). Most consumer computers can run the Unity Editor with this project at acceptable performance.
 
 
 This guide assumes you are a newcomer to the Unity game engine.
