@@ -7,6 +7,6 @@ Note:
   
 2. Open the Files->Build Settings window and clear out any of its scenes, then add this scene to your build settings
   
-3. [Follow the same steps as the WebGL build](VR Toolkit Scene (Do not modify. Please duplicate this scene and raname it))
+3. [Follow the same steps as the WebGL build](https://github.com/UWRealityLab/StructuralQueryToolkit/wiki/3.-Setting-up-the-scene#importing-your-model)
   
 4. Move the "XR Origin" object to decide the game's starting point
